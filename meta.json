@@ -1,0 +1,21 @@
+{
+ "flows": [
+  {"channel": "Apple Ads", "term": "halal stocks", "headline": "Halal stocks, checked in seconds", "paywall_opens_on": "the full compliance report behind AMD’s status", "note": "AMD’s compliance status shown free before any price"},
+  {"channel": "Apple Ads", "term": "zakat", "headline": "Zakat on your investments, calculated for you", "paywall_opens_on": "the Free vs Pro table, linked accounts first", "note": "$231.29 of zakat due and Islamic Relief ready before any price"},
+  {"channel": "Apple Ads", "term": "musaffa", "headline": "Taking the guesswork out of Halal Investing", "paywall_opens_on": "4.8 stars and two App Store reviews above the plans", "note": "asks which screening rulebook they follow"}
+ ],
+ "prices": {"yearly": "$119.99", "monthly": "$14.99", "trial": "none", "offer": "$79.99 for one year", "source": "Zoya help center (How much does Zoya Pro cost?); US App Store In-App Purchases list"},
+ "today": {"text": "every search taps Get on the same App Store page, with screenshots from 2019–2020, and opens the same first launch", "source": "audit_frames"},
+ "asks": [],
+ "rebuild": "the Apple Ads search picks the first launch: the search answered first, one question, a free result before any price, and a paywall that opens where Free stops",
+ "ideas": [
+  {"n": 1, "title": "Open on the search they typed", "screen": "Arrive", "outcome": "CR +3–8%"},
+  {"n": 2, "title": "Ask the one thing the search didn’t say, and use it", "screen": "One question", "outcome": "CR +10–15%"},
+  {"n": 3, "title": "A real result before any price", "screen": "First result", "outcome": "CR +10–20%"},
+  {"n": 4, "title": "Open the paywall where Free stops", "screen": "Paywall", "outcome": "CR +5–15%"},
+  {"n": 5, "title": "Yearly at $10.00 a month, and one offer for people who close", "screen": "If they close", "outcome": "ARPU +5–10%"}
+ ],
+ "outcome": {"purchases": "+10–20%", "arpu": "+5–10%"},
+ "languages": ["EN", "AR"],
+ "url": "https://eddieatadapty.github.io/zoya-flow-rebuild/"
+}
